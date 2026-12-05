@@ -139,6 +139,8 @@ Starter `manifest.json`:
 - [ ] Deadline countdown
 - [ ] Habit tracker
 - [ ] Ukrainian / English language switch
+- [ ] Users bg-image (selection from the offered options or a random choice based on a given query)
+- [ ] A random quote for motivation or encouragement
 
 ---
 
