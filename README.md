@@ -106,41 +106,75 @@ Starter `manifest.json`:
 
 ---
 
-## 🗺️ Roadmap
+# 🗺️ Project Roadmap
 
-**Stage 1: Foundation**
+## Stage 1: Foundation & Setup
 
-- [ ] Basic extension structure
-- [ ] New tab override
-- [ ] Clock and date
-- [ ] Search bar
+- [ ] Initialize Git repository
+- [ ] Create the basic Chrome Extension structure (Manifest V3)
+- [ ] Configure the New Tab page override
+- [ ] Build the main dashboard layout
 
-**Stage 2: Tabs**
+## Stage 2: Core Dashboard
 
-- [ ] Open tabs as cards
-- [ ] Switching and closing tabs
-- [ ] Grouping and search
+- [ ] Digital clock and date
+- [ ] Google search bar
+- [ ] Quick links / bookmarks
+  - [ ] Create bookmark groups
+  - [ ] Add, edit and remove bookmarks
+  - [ ] Organize bookmarks into categories
+  - [ ] Save bookmarks using localStorage
+- [ ] Basic dashboard customization
 
-**Stage 3: Daily info**
+## Stage 3: Daily Essentials
 
-- [ ] Weather
+- [ ] Weather widget
 - [ ] To-do list
-- [ ] Quick links
+  - [ ] Add and remove tasks
+  - [ ] Mark tasks as completed
+  - [ ] Save tasks using localStorage
+- [ ] Daily quote widget
 
-**Stage 4: Design**
+## Stage 4: Visual Design & Personalization
 
-- [ ] Random backgrounds
+- [ ] Custom dashboard backgrounds
+- [ ] Random background selection
 - [ ] Light and dark themes
+- [ ] Seasonal decorations and animations
+  - [ ] Winter theme (snowfall, Christmas decorations)
+- [ ] Show / hide dashboard widgets
 
-**💡 Ideas for later**
+## Stage 5: Productivity Tools
 
-- [ ] Focus timer / Pomodoro
-- [ ] Notes
+- [ ] YouTube quick search
+- [ ] Simple focus timer / Pomodoro
+- [ ] Notes widget
 - [ ] Deadline countdown
-- [ ] Habit tracker
+
+## Stage 6: Advanced Customization
+
+- [ ] Custom background selection from Unsplash
+- [ ] Search for backgrounds using user-defined prompts
+- [ ] Custom widget arrangement
 - [ ] Ukrainian / English language switch
-- [ ] Users bg-image (selection from the offered options or a random choice based on a given query)
-- [ ] A random quote for motivation or encouragement
+
+## Stage 7: Personalized News Feed
+
+- [ ] Integrate a news feed
+- [ ] Display news from different categories and sources
+- [ ] Add reactions to news articles
+- [ ] Track user preferences based on reactions
+- [ ] Generate personalized news recommendations
+- [ ] Continuously improve recommendations based on user feedback
+
+---
+
+## 💡 Future Ideas
+
+- [ ] Additional dashboard widgets
+- [ ] Seasonal theme variations
+- [ ] Customizable widget layouts
+- [ ] Personalized content and recommendations
 
 ---
 
