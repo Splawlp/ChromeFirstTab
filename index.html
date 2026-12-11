@@ -3,10 +3,92 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Andika:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="./css/style.css" />
+    <link
+      rel="shortcut icon"
+      href="./public/icons/favicon.ico"
+      type="image/x-icon"
+    />
     <title>New Tab</title>
   </head>
   <body>
+    <header>
+      <nav>
+        <ul class="nav-bar">
+          <li>
+            <button type="button" id="home-tab" class="current-nav-tab">
+              Home
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              aria-label="Add new tab profile"
+              id="new-nav-tab-btn"
+            >
+              +
+            </button>
+          </li>
+        </ul>
+      </nav>
+      <div class="searching-bar">
+        <img
+          src="./public/icons/searching-icon.png"
+          alt=""
+          loading="lazy"
+          class="searching-icon"
+        />
+        <label for="search">Search...</label>
+        <input type="text" name="search" id="search" placeholder="Search..." />
+        <img
+          src="./public/icons/google-logo.png"
+          alt=""
+          loading="lazy"
+          class="google-icon"
+        />
+      </div>
+      <div class="quick-info">
+        <div class="temp">text</div>
+        <div class="focus">text</div>
+        <div class="time">text</div>
+      </div>
+    </header>
+
+    <main class="dashboard">
+      <div class="bookmarks" id="bookmarks">
+        <section class="card bookmark-group">
+          <h2>Main</h2>
+          <ul class="bookmark-list">
+            <!-- посилання додаються з JS -->
+          </ul>
+          <button type="button" class="add-link">+ Add link</button>
+        </section>
+      </div>
+
+      <aside class="widgets">
+        <section class="card news">
+          <h2>Today News</h2>
+        </section>
+
+        <section class="card pomodoro">
+          <h2>Pomodoro</h2>
+        </section>
+      </aside>
+    </main>
+    <footer>
+      <button type="button" aria-label="Open menu" id="open-menu-btn">
+        <img src="./public/icons/menu-white.png" alt="" loading="lazy" />
+      </button>
+      <button type="button" aria-label="Open settings" id="open-settings-btn">
+        <img src="./public/icons/settings-white.png" alt="" loading="lazy" />
+      </button>
+    </footer>
     <p id="author"></p>
     <script type="module" src="./js/main.js"></script>
   </body>

@@ -110,10 +110,10 @@ Starter `manifest.json`:
 
 ## Stage 1: Foundation & Setup
 
-- [ ] Initialize Git repository
-- [ ] Create the basic Chrome Extension structure (Manifest V3)
-- [ ] Configure the New Tab page override
-- [ ] Build the main dashboard layout
+- [x] Initialize Git repository
+- [x] Create the basic Chrome Extension structure (Manifest V3)
+- [x] Configure the New Tab page override
+- [x] Build the main dashboard layout
 
 ## Stage 2: Core Dashboard
 
