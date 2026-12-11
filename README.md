@@ -46,7 +46,7 @@ Every time I open Chrome, the page looks different:
 
 ### 🧩 Extras for later
 
-I'll add these as needed (see the [Roadmap](#-roadmap)).
+I'll add these as needed (see the [Roadmap](#roadmap)).
 
 ---
 
@@ -64,15 +64,19 @@ The extension overrides the **new tab** page. To have it show up on browser star
 ## 📁 Project structure
 
 ```
-my-start-page/
-├── index.html          # main page
+ChromeFirstTab/
 ├── css/
-│   ├── style.css        # main styles
+│   └── style.css
+├── imgs/
 ├── js/
-│   ├── main.js          # entry point
-│
-├── images/              # icons and backgrounds
-├── .prettierrc          # code style
+│   ├── config.js
+│   └── main.js
+├── public/
+│   └── icons/
+├── .gitignore
+├── .prettierrc
+├── index.html
+├── manifest.json
 └── README.md
 ```
 
@@ -105,6 +109,8 @@ Starter `manifest.json`:
 ```
 
 ---
+
+<a id="roadmap"></a>
 
 # 🗺️ Project Roadmap
 
