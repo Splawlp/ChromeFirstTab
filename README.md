@@ -70,6 +70,8 @@ ChromeFirstTab/
 ├── imgs/
 ├── js/
 │   ├── config.js
+│   ├── quickinfo.js
+│   ├── suggestion.js
 │   └── main.js
 ├── public/
 │   └── icons/

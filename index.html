@@ -37,22 +37,35 @@
           </li>
         </ul>
       </nav>
-      <div class="searching-bar">
+      <form
+        class="searching-bar"
+        action="https://www.google.com/search"
+        method="get"
+      >
         <img
           src="./public/icons/searching-icon.png"
           alt=""
           loading="lazy"
           class="searching-icon"
         />
-        <label for="search">Search...</label>
-        <input type="text" name="search" id="search" placeholder="Search..." />
-        <img
-          src="./public/icons/google-logo.png"
-          alt=""
-          loading="lazy"
-          class="google-icon"
+        <label for="search" class="visually-hidden">Search Google</label>
+        <input
+          type="text"
+          name="q"
+          id="search"
+          placeholder="Search..."
+          autocomplete="off"
+          list="search-suggestions"
         />
-      </div>
+        <datalist id="search-suggestions"></datalist>
+        <button
+          type="submit"
+          class="google-btn"
+          aria-label="Search with Google"
+        >
+          <img src="./public/icons/google-logo.png" alt="" loading="lazy" />
+        </button>
+      </form>
       <div class="quick-info">
         <div id="temp">text</div>
         <div id="focus">text</div>

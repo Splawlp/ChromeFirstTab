@@ -5,5 +5,6 @@
   "description": "A personalized browser dashboard",
   "chrome_url_overrides": {
     "newtab": "index.html"
-  }
+  },
+  "host_permissions": ["https://suggestqueries.google.com/*"]
 }

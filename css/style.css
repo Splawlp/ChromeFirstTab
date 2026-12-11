@@ -1,3 +1,4 @@
+/* ========== Reset ========== */
 *,
 *::before,
 *::after {
@@ -45,12 +46,14 @@ li {
   list-style: none;
 }
 
+/* ========== Variables ========== */
 :root {
   --color-surface: rgba(255, 255, 255, 0.7);
-  --button-text-color: #1b2838;
   --accent-color-surface: #4f8ba3;
+  --button-text-color: #1b2838;
 }
 
+/* ========== Base ========== */
 * {
   font-family: 'Andika', sans-serif;
   font-weight: 400;
@@ -58,63 +61,14 @@ li {
 }
 
 body {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 25px;
-  margin: 0;
-  padding: 15px;
-  box-sizing: border-box;
-  background: no-repeat center center fixed;
+  background: brown no-repeat center center fixed;
   background-size: cover;
   color: white;
-  background-color: brown;
 }
 
-#author {
-  position: absolute;
-  bottom: 10px;
-  left: 10px;
-}
-
-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.nav-bar,
-.searching-bar {
-  background-color: var(--color-surface);
-}
-
-.nav-bar {
-  border-radius: 15px;
-  padding: 1px 6px;
-}
-
-.quick-info div {
-  border-radius: 9px;
-  padding: 1px 15px;
-  width: 115px;
-  text-align: center;
-}
-
-#date-time {
-  font-size: 1.25em;
-  font-weight: 600;
-}
-
-.nav-bar,
-.quick-info {
-  display: flex;
-  gap: 15px;
-  align-items: center;
-}
-
-nav,
-.quick-info {
-  max-width: 30%;
+h2,
+#author a {
+  text-shadow: 1px 1px 2px #1b2838;
 }
 
 button {
@@ -129,13 +83,71 @@ button:focus {
   transform: scale(1.07);
 }
 
+/* ========== Layout ========== */
+body {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding: 15px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  gap: 10px;
+}
+
+aside {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 350px;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-left: auto;
+}
+
+#author {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+}
+
+/* ========== Navigation ========== */
+nav,
+.quick-info {
+  max-width: 30%;
+}
+
+.nav-bar,
+.quick-info {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.nav-bar {
+  background-color: var(--color-surface);
+  border-radius: 15px;
+  padding: 1px 6px;
+}
+
 .nav-bar button {
   padding: 12px 30px;
   border-radius: 17px;
 }
 
-.current-nav-tab,
-.quick-info div {
+.current-nav-tab {
   background-color: var(--accent-color-surface);
   color: white;
 }
@@ -149,20 +161,22 @@ button:focus {
   transform: scale(1.3);
 }
 
+/* ========== Search bar ========== */
 .searching-bar {
   position: relative;
   width: 30%;
-  border-radius: 20px;
   max-height: 46px;
+  background-color: var(--color-surface);
   border: 1px solid var(--accent-color-surface);
+  border-radius: 20px;
 }
 
 .searching-bar input {
   width: 100%;
+  padding: 9px 35px 12px;
+  background-color: transparent;
   border: none;
   border-radius: 20px;
-  background-color: transparent;
-  padding: 9px 35px 12px;
   outline: none;
   cursor: text;
 }
@@ -171,48 +185,53 @@ button:focus {
   color: #777;
 }
 
-.searching-bar label {
-  display: none;
+.searching-icon,
+.google-btn {
+  position: absolute;
+  top: 50%;
+  translate: 0 -50%;
 }
 
 .searching-icon {
+  left: 15px;
   width: 13px;
   height: 13px;
-  position: absolute;
-  left: 15px;
-  top: 16px;
 }
 
-.google-icon {
+.google-btn {
+  right: 15px;
   width: 19px;
   height: 19px;
-  position: absolute;
-  right: 15px;
-  top: 13px;
-  background-color: white;
   padding: 3px;
+  background-color: white;
   border-radius: 100%;
 }
 
-main,
-aside {
-  gap: 10px;
+.google-btn img {
+  width: 13px;
+  height: 13px;
 }
 
-main {
-  flex: 1;
-  display: flex;
+/* ========== Quick info ========== */
+.quick-info div {
+  width: 115px;
+  padding: 1px 15px;
+  background-color: var(--accent-color-surface);
+  border-radius: 9px;
+  color: white;
+  text-align: center;
 }
 
+#date-time {
+  font-size: 1.25em;
+  font-weight: 600;
+}
+
+/* ========== Cards & bookmarks ========== */
 .card {
   background-color: var(--color-surface);
   border-radius: 20px;
   padding: 15px;
-}
-
-h2,
-#author a {
-  text-shadow: 1px 1px 2px #1b2838;
 }
 
 .bookmarks {
@@ -227,25 +246,12 @@ h2,
   margin-bottom: 10px;
 }
 
-aside {
-  display: flex;
-  flex-direction: column;
-  margin-left: auto;
-  width: 350px;
-}
-
-footer {
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
-  margin-left: auto;
-}
-
+/* ========== Footer buttons ========== */
 footer button {
   width: 40px;
   height: 40px;
-  border-radius: 100%;
   padding: 8px;
+  border-radius: 100%;
 }
 
 #open-menu-btn {
@@ -254,4 +260,13 @@ footer button {
 
 #open-settings-btn {
   background-color: var(--accent-color-surface);
+}
+
+/* ========== Utilities ========== */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
 }
