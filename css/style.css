@@ -97,6 +97,12 @@ header {
   border-radius: 9px;
   padding: 1px 15px;
   width: 115px;
+  text-align: center;
+}
+
+#date-time {
+  font-size: 1.25em;
+  font-weight: 600;
 }
 
 .nav-bar,
@@ -148,6 +154,7 @@ button:focus {
   width: 30%;
   border-radius: 20px;
   max-height: 46px;
+  border: 1px solid var(--accent-color-surface);
 }
 
 .searching-bar input {
@@ -201,6 +208,11 @@ main {
   background-color: var(--color-surface);
   border-radius: 20px;
   padding: 15px;
+}
+
+h2,
+#author a {
+  text-shadow: 1px 1px 2px #1b2838;
 }
 
 .bookmarks {

@@ -1,10 +1,14 @@
 import { ACCESS_KEY } from './config.js';
+import { initDateTime } from './quickInfo.js';
 
-// fetch(
-//   `https://api.unsplash.com/photos/random?orientation=landscape&query=winter&client_id=${ACCESS_KEY}`
-// )
-//   .then((res) => res.json())
-//   .then((data) => {
-//     document.body.style.backgroundImage = `url(${data.urls.full})`;
-//     document.getElementById('author').textContent = `By: ${data.user.name}`;
-//   });
+fetch(
+  `https://api.unsplash.com/photos/random?orientation=landscape&query=winter&client_id=${ACCESS_KEY}`
+)
+  .then((res) => res.json())
+  .then((data) => {
+    document.body.style.backgroundImage = `url(${data.urls.raw})`;
+    document.getElementById('author').innerHTML =
+      `<a href='${data.urls.raw}'>By: ${data.user.name}</a>`;
+  });
+
+initDateTime();

@@ -123,7 +123,7 @@ Starter `manifest.json`:
 
 ## Stage 2: Core Dashboard
 
-- [ ] Digital clock and date
+- [x] Digital clock and date
 - [ ] Google search bar
 - [ ] Quick links / bookmarks
   - [ ] Create bookmark groups
