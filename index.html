@@ -55,9 +55,17 @@
           id="search"
           placeholder="Search..."
           autocomplete="off"
-          list="search-suggestions"
+          role="combobox"
+          aria-autocomplete="list"
+          aria-expanded="false"
+          aria-controls="search-suggestions"
         />
-        <datalist id="search-suggestions"></datalist>
+        <ul
+          class="suggestions"
+          id="search-suggestions"
+          role="listbox"
+          hidden
+        ></ul>
         <button
           type="submit"
           class="google-btn"

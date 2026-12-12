@@ -126,7 +126,7 @@ Starter `manifest.json`:
 ## Stage 2: Core Dashboard
 
 - [x] Digital clock and date
-- [ ] Google search bar
+- [x] Google search bar
 - [ ] Quick links / bookmarks
   - [ ] Create bookmark groups
   - [ ] Add, edit and remove bookmarks

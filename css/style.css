@@ -212,6 +212,80 @@ nav,
   height: 13px;
 }
 
+/* ========== Search suggestions ========== */
+.searching-bar.open {
+  border-radius: 20px 20px 0 0;
+}
+
+.searching-bar.open input {
+  border-radius: 20px 20px 0 0;
+}
+
+.suggestions {
+  position: absolute;
+  top: 100%;
+  left: -1px;
+  right: -1px;
+  z-index: 10;
+  padding: 4px 0 10px;
+  background-color: rgba(255, 255, 255, 0.95);
+  border: 1px solid var(--accent-color-surface);
+  border-top: none;
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 4px 6px rgba(32, 33, 36, 0.28);
+  color: #202124;
+}
+
+.suggestions[hidden] {
+  display: none;
+}
+
+.suggestions li {
+  position: relative;
+  padding: 6px 15px 6px 35px;
+  cursor: pointer;
+}
+
+.suggestions li::before {
+  content: '';
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  width: 13px;
+  height: 13px;
+  translate: 0 -50%;
+  background: url('../public/icons/searching-icon.png') center / contain
+    no-repeat;
+}
+
+.suggestions li:hover,
+.suggestions li.active {
+  background-color: rgba(0, 0, 0, 0.06);
+}
+
+.suggestions b {
+  font-weight: 700;
+}
+
+.suggestions li.recent::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23777' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 6v6l4 2'/%3E%3C/svg%3E");
+}
+
+.suggestions .remove {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  translate: 0 -50%;
+  padding: 0 4px;
+  color: #777;
+  font-size: 1.2em;
+  line-height: 1;
+}
+
+.suggestions .remove:hover {
+  color: #202124;
+}
+
 /* ========== Quick info ========== */
 .quick-info div {
   width: 115px;
