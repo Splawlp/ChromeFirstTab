@@ -128,15 +128,14 @@ Starter `manifest.json`:
 - [x] Digital clock and date
 - [x] Google search bar
 - [ ] Quick links / bookmarks
-  - [ ] Create bookmark groups
   - [ ] Add, edit and remove bookmarks
   - [ ] Organize bookmarks into categories
   - [ ] Save bookmarks using localStorage
-- [ ] Basic dashboard customization
+- [x] Basic dashboard customization (random bg-image)
 
 ## Stage 3: Daily Essentials
 
-- [ ] Weather widget
+- [x] Weather widget
 - [ ] To-do list
   - [ ] Add and remove tasks
   - [ ] Mark tasks as completed

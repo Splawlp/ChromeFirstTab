@@ -287,25 +287,58 @@ nav,
 }
 
 /* ========== Quick info ========== */
-.quick-info div {
-  width: 115px;
-  padding: 1px 15px;
+.quick-info {
+  align-items: stretch;
+}
+
+.quick-info > div {
+  min-width: 120px;
+  padding: 1px 12px;
   background-color: var(--accent-color-surface);
   border-radius: 9px;
   color: white;
-  text-align: center;
+  text-align: right;
 }
 
-#date-time {
-  font-size: 1.25em;
-  font-weight: 600;
+.quick-info-title {
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.quick-info-desc {
+  font-size: 1.4em;
+  font-weight: 500;
+}
+
+#temp {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
+
+.temp-icon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+}
+
+.temp-text {
+  min-width: 0;
+  max-width: 100px;
+}
+
+.temp-text .quick-info-title {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
 }
 
 /* ========== Cards & bookmarks ========== */
 .card {
   background-color: var(--color-surface);
   border-radius: 20px;
-  padding: 15px;
+  padding: 7px 15px 15px;
 }
 
 .bookmarks {
@@ -318,6 +351,17 @@ nav,
 .bookmark-group {
   break-inside: avoid;
   margin-bottom: 10px;
+}
+
+.bookmarks-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bookmarks-btn {
+  width: 20px;
+  height: 20px;
 }
 
 /* ========== Footer buttons ========== */

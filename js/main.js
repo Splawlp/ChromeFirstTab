@@ -1,6 +1,7 @@
 import { ACCESS_KEY } from './config.js';
 import { initDateTime } from './quickInfo.js';
 import { initSuggestions } from './suggestions.js';
+import { getWeatherCity } from './quickInfo.js';
 
 // fetch(
 //   `https://api.unsplash.com/photos/random?orientation=landscape&query=winter&client_id=${ACCESS_KEY}`
@@ -14,3 +15,17 @@ import { initSuggestions } from './suggestions.js';
 
 initDateTime();
 initSuggestions();
+
+const dashboardEl = document.getElementById('dashboard');
+
+dashboardEl.addEventListener('click', (e) => {
+  const addLinkBtn = document.querySelectorAll('.add-link');
+  if (addLinkBtn) {
+    e.preventDefault();
+    const targetGroupId =
+      addLinkBtn.closest('[data-bookmarkId]').dataset.bookmarkId;
+  }
+  console.log(targetGroupId);
+});
+
+getWeatherCity();
